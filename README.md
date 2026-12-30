@@ -140,12 +140,6 @@ accelerate launch train_text_autoencoder.py --stage 2 --init runs/text_ae/s1/fin
     --audiocaps-val audiocaps/val.csv --style-mode by-source
 ```
 
-* `--style-mode` adds a short text indicator between the latent prefix and the caption: `const` puts
-  "Caption:" before every caption, `by-source` puts "Audio caption:" before AudioCaps captions and "Caption:"
-  before the others; `none` uses no indicator. Generation picks the audio style when an audio condition is
-  given (`generate.py --text-style` overrides).
-* `--noise-std` (default 0.01) adds Gaussian noise to the latent during training; `--projector linear`,
-  `--epochs`, `--lr` and `--batch-size` change the recipe. `--resume latest` continues a run.
 * Each checkpoint directory (`resampler.pt`, `input_proj.pt`, `projector.pt`, `decoder_lora/`, `config.json`)
   is a `--text-autoencoder` directory for inference and a `--text-ae-ckpt` directory for the data pipeline.
 
@@ -175,9 +169,6 @@ accelerate launch train.py --results-dir runs/modaliff-L \
   file list is rejected.
 * `--on-save-cmd "<command with {ckpt} and {step}>"` runs a shell command (non-blocking) after each
   checkpoint, e.g. to submit an evaluation job.
-* `--preset S|M|L|XL` sets the denoiser size (L is the main model).
-* Paper ablations: `--objective pred_noise|pred_v`, `--scheduler rf` (Tab. 7), `--local-pe` (Fig. 4),
-  `--no-attr-emb`, `--seq-level-adaln` (Tab. 8).
 
 Checkpoints are written to `--results-dir` every `--save-every` steps; `--resume` continues a run.
 Export the EMA weights for inference with
