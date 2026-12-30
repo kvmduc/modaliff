@@ -10,7 +10,10 @@ Duc Kieu, Kien Do, Minh Khoa Le, Tung Kieu, Dang Nguyen, Thin Nguyen
 > **Accepted at AAAI 2027 as an oral presentation.**
 
 <p align="center">
-  <img src="assets/teaser.png" width="100%" alt="Existing any-to-any approaches (joint modeling, shared representation) compared with Modaliff, which learns from bimodal pairs and keeps each modality's native tokens, and the four steps of Modaliff: encode, concatenate, denoise, decode">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/teaser.png">
+    <img src="assets/teaser.webp" width="100%" alt="Existing any-to-any approaches (joint modeling, shared representation) compared with Modaliff, which learns from bimodal pairs and keeps each modality's native tokens, and the four steps of Modaliff: encode, concatenate, denoise, decode">
+  </picture>
 </p>
 
 Modaliff generates text, images and audio from any of the other modalities with one diffusion
@@ -235,7 +238,7 @@ train_unpaired.py          image<->audio without image-audio pairs (Eq. 10)
 train_composable.py        multi-condition finetuning
 generate.py                inference CLI
 demo.ipynb                 demo notebook
-assets/teaser.png          README figure
+assets/                   README figure (animated teaser.webp, static teaser.png)
 export_weights.py          training checkpoint -> inference weights
 data_pipeline/             latent extraction and composed-pair construction
 ```
