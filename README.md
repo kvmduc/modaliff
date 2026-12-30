@@ -18,7 +18,7 @@ Duc Kieu, Kien Do, Minh Khoa Le, Tung Kieu, Dang Nguyen, Thin Nguyen
 </p>
 
 Modaliff generates text, images and audio from any of the other modalities with one diffusion
-transformer. Every condition keeps its native tokens (text 32×256, image 1×768, audio 1×512); the
+transformer. Every condition keeps its native tokens; the
 conditions and the noisy target are concatenated into one token sequence and denoised by a single
 shared network. Per-token attributes (role, modality, timestep) drive a token-wise AdaLN, and a
 role-based positional embedding lets a target read its conditions as an unordered set. Multiple
