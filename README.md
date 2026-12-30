@@ -4,6 +4,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2610.25533-b31b1b)](https://arxiv.org/abs/2610.25533)
 [![Project page](https://img.shields.io/badge/Project-page-0f766e)](https://kvmduc.github.io/modaliff-website/)
 [![Weights](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-kvmduc3%2Fmodaliff-f59e0b)](https://huggingface.co/kvmduc3/modaliff)
+[![License: MIT](https://img.shields.io/badge/License-MIT-64748b)](LICENSE)
 
 Duc Kieu, Kien Do, Minh Khoa Le, Tung Kieu, Dang Nguyen, Thin Nguyen
 
@@ -27,7 +28,7 @@ on composed captions.
 ## Installation
 
 ```bash
-git clone <this repository> modaliff && cd modaliff
+git clone https://github.com/kvmduc/modaliff.git && cd modaliff
 conda create -n modaliff python=3.10 -y && conda activate modaliff
 pip install -r requirements.txt
 pip install --no-deps audioldm==0.1.1      # without its pinned dependencies (they are in requirements.txt)
@@ -265,3 +266,8 @@ Modaliff builds on [AudioLDM](https://github.com/haoheliu/AudioLDM), [Stable unC
 [CLIP](https://github.com/openai/CLIP) and [Qwen3](https://github.com/QwenLM/Qwen3). The AudioLDM checkpoint
 redistributed with the weights is © its authors and licensed under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## License
+
+The code is released under the [MIT License](LICENSE). Third-party code and the pretrained models downloaded at
+run time keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
