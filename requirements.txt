@@ -1,0 +1,34 @@
+# Tested with Python 3.10 and torch 2.6 (CUDA 12.4) / torch 2.11 (CUDA 12.6).
+torch>=2.4
+torchaudio>=2.4
+torchvision             # imported by AudioLDM
+accelerate>=1.1
+ema-pytorch>=0.7
+transformers>=4.51      # Qwen3
+diffusers>=0.35         # Stable-UnCLIP image decoder (>=0.37 for data_pipeline/synthesize_images.py, FLUX.2 klein)
+peft>=0.18              # text-autoencoder decoder LoRA
+safetensors
+soundfile
+pillow
+tqdm
+numpy
+# AudioLDM (CLAP audio encoder + audio decoder). Install it without its pinned dependencies:
+#   pip install --no-deps audioldm==0.1.1
+# and its runtime requirements below.
+librosa==0.9.2
+setuptools<81           # librosa 0.9.2 imports pkg_resources, removed in setuptools 81
+soxr                    # imported by transformers' audio utilities when librosa is installed
+torchlibrosa==0.0.9
+ftfy
+progressbar
+pyyaml
+einops
+scipy
+pandas
+chardet
+# demo notebook
+matplotlib
+notebook
+# optional
+wandb                   # training logs
+sacrebleu               # text-autoencoder reconstruction metrics

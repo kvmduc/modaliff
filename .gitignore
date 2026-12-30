@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# weights, latents, data and run outputs stay out of the repository
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+runs/
+checkpoints/
+latents/
+outputs/
+wandb/
+*.log
